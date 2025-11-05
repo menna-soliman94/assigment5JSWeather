@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", "Open Sans", sans-serif;
+  /* line-height: 1.5; */
+  font-weight: 300;
+  color: #bfc1c8;
+  font-size: 14px;
+}
+
+/* Navbar */
+nav {
+  background-color: #1e202b;
+}
+nav a img {
+  width: 70px;
+}
+nav .site-title {
+  font-size: 10px;
+  color: #bfc1c8;
+}
+nav .nav-link {
+  color: white;
+  border-radius: 30px;
+  border: 2px solid transparent;
+  padding: 5px 25px;
+}
+.navbar-nav .nav-link:active,
+.navbar-nav .nav-link:focus {
+  color: #009ad8;
+  border-color: #009ad8;
+  padding: 5px 25px;
+}
+
+/* Home */
+.home {
+  background-image: linear-gradient(#000000ad, #000000ad),
+    url(../photo-1541423408854-5df732b6f6d1.jpeg);
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  padding-top: 100px;
+}
+.find-location input[type="text"] {
+  background-color: #1e202b;
+  color: white;
+  padding: 20px 50px 20px 20px;
+}
+.find-location input[type="button"] {
+  background-color: #009ad8;
+  border-radius: 30px;
+  top: 5px;
+  right: 5px;
+  bottom: 5px;
+  padding: 0px 50px;
+  color: white;
+}
+
+.home .card-body-day .numb2 {
+  font-size: 10px;
+}
+.home .card-header-today {
+  color: #bfc1c8;
+  background-color: #222530;
+}
+.home .card-header-day {
+  color: #bfc1c8;
+  background-color: #222530;
+}
+.home .card.first-day .card-body-day {
+  background-color: #222530;
+}
+.home .card.first-day .card-header-day {
+  background-color: #323544;
+}
+
+.home .card-body-today {
+  background-color: #323544;
+}
+.home .card-body-day {
+  background-color: #323544;
+  padding: 35px 20px;
+}
+.home .card .card-body-today .location,
+.home .card .card-body-day .numb2,
+.home .card span {
+  color: #bfc1c8;
+}
+.home .card .location-desc {
+  color: #009ad8;
+}
+/* Footer */
+.footer {
+  background: #262936;
+  padding: 50px 0;
+}
+
+.footer .social-links {
+  padding-left: 100px;
+}
+.footer .social-links a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1e202b;
+  color: #00aaff;
+  text-align: center;
+  line-height: 40px;
+  font-size: 18px;
+  transition: 0.5s;
+}
+
+.footer .social-links a:hover {
+  background-color: #00aaff;
+  color: #fff;
+}
+.footer p {
+  color: #bfc1c8;
+}
